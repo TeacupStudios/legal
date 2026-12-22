@@ -4,7 +4,7 @@ title: Mimic Privacy Policy
 
 # Mimic Privacy Policy
 
-Effective date: 21 December 2026
+Effective date: 22 December 2026
 
 This policy explains what happens to your data when you play **Mimic**, the pass-and-play party game by Teacup Studios, on Android and iOS. It applies to everyone, in every country. Mimic has no accounts: you never need to sign up, log in or give your name to play.
 
@@ -38,7 +38,7 @@ The legal bases are those of the EU General Data Protection Regulation (GDPR) Ar
 | Crash reports | Error and crash details, device model, operating system, app version, a random installation ID | Find and fix crashes | Consent in the EU/EEA, the UK and Switzerland (Google's consent form: "Store and/or access information on a device" and "Develop and improve services"); legitimate interest elsewhere (a game that does not crash). No IP address is stored with Sentry reports | Google (Firebase Crashlytics) and Sentry (EU data region) |
 | App updates | A random installation ID created by the update service (EAS client ID), IP address, platform, app and runtime version | Check at start-up whether a fix is ready and download it | Legitimate interest (delivering fixes quickly) | Expo (EAS Update) |
 | Purchases | An anonymous purchase ID (your support ID), purchase receipts and history, device and app information, IP address, and diagnostic data that Google's Play Billing library sends to Google about the store connection | Unlock and restore Ad-Free and VIP; handle refunds | Contract | Google Play or Apple (they sell and charge), RevenueCat (manages the unlock) |
-| AI categories and AI translation (VIP) | The theme or words you type, the target language, your support ID, IP address | Create or translate the word list you asked for; enforce the daily VIP limit and stop abuse | Contract (the feature); legitimate interest (limits and abuse prevention) | Our server on Vercel, OpenAI, and OpenRouter as a backup |
+| AI categories and AI translation (VIP) | The theme or words you type, the target language, your support ID, IP address | Create or translate the word list you asked for; enforce the daily VIP limit and stop abuse | Contract (the feature); legitimate interest (limits and abuse prevention) | Our server on Vercel, OpenAI |
 | Feedback, language requests and reports about AI content | Your message, your e-mail address only if you type it, app language, app version, operating system and its version, and whether you bought Ad-Free or VIP | Read and answer your message; fix reported content | Legitimate interest; for the optional e-mail, your choice to give it so we can reply | Our server on Vercel, Google (Firestore) |
 | Settings and game progress on your phone | Player names or nicknames you type in, language, settings, number of games played, reminders shown, your own categories | Make the game work and remember your choices | Strictly necessary for the app you use | Stays on your phone |
 | Store features | IP address and app information when Mimic checks for a store update or asks for a rating | Offer updates and the store's rating dialog | Legitimate interest | Google Play or Apple |
@@ -67,7 +67,7 @@ Ad-Free removes ads. Nothing that needs your consent (ads, analytics) starts bef
 
 ## 5. AI features
 
-VIP players can have word lists created or translated by AI. What you type goes to our server, which sends it to **OpenAI** and, if OpenAI is not available, to **OpenRouter**, which passes it to another AI provider. We have set these services to not use your text for training. OpenAI may keep requests for up to 30 days to detect abuse and then deletes them; OpenRouter is set to use only providers that do not keep your text, as far as its settings allow. We do not store your prompts. We keep a usage counter per support ID (and a protected form of your IP address) to enforce the daily limit and prevent abuse.
+VIP players can have word lists created or translated by AI. What you type goes to our server, which sends it to **OpenAI**. Your text is not used to train OpenAI's models. OpenAI may keep requests for up to 30 days to detect abuse and then deletes them. We do not store your prompts. We keep a usage counter per support ID (and a protected form of your IP address) to enforce the daily limit and prevent abuse.
 
 Please do not type personal information, such as names or private details, into AI prompts or custom words.
 
@@ -90,7 +90,7 @@ We use these service providers. They process data on our behalf and under our in
 | Google Play, Apple | Selling, payment, refunds, store updates and ratings | Worldwide | Independent controllers under their own terms: https://policies.google.com/privacy and https://www.apple.com/legal/privacy/ |
 | Expo (650 Industries, Inc.) | Over-the-air app updates | US | Processor |
 | Vercel, Inc. | Our server for AI and feedback | EU and US | Processor |
-| OpenAI and OpenRouter | AI word lists and translation | US | Processor; no training; OpenAI keeps requests up to 30 days for abuse checks (section 5) |
+| OpenAI | AI word lists and translation | US | Processor; no training; OpenAI keeps requests up to 30 days for abuse checks (section 5) |
 | Discord | Team notice that new feedback, a language request or an AI-content report arrived: type, app language and a reference number (for AI-content reports also the reason you picked from the list). No message, e-mail address or device details | US | Team chat under Discord's own terms; it receives no personal data about you |
 
 We may also disclose data if the law requires it, or to protect players or Mimic against fraud or abuse.
@@ -172,4 +172,3 @@ We keep secret keys only on our server, send all data over encrypted connections
 ## 15. Changes
 
 When this policy changes, we update it on this page with a new effective date. If the change is important, for example a new kind of data or a new recipient, we will also tell you in the app before it takes effect and, where it needs consent, ask again.
-
